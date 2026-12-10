@@ -1,7 +1,7 @@
 # Cal-Rooftop-Solar-ABM
 ## Overview
-[!WARNING]
-This repo is currently a work in progress. The following describes what the repo aims to acheive, once completed.
+> [!WARNING]
+> This repo is currently a work in progress. The following describes what the repo aims to acheive, once completed.
 
 This repository contains an agent-based model of rooftop solar adoption in California, as well as the code used to build, calibrate, and validate it.
 This work was completed as part of UC Berkeley's 2026-2027 Undergraduate Data Science Honors Thesis Program.
