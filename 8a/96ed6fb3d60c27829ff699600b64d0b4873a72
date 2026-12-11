@@ -1,0 +1,21 @@
+"scripts/data download/fetch_nsrdb.py"
+  h_7b69bcd6d225e7 1-139
+.env.example
+  h_7b69bcd6d225e7 1-2
+.gitignore
+  h_7b69bcd6d225e7 4
+  h_7b69bcd6d225e7 3
+requirements.txt
+  h_7b69bcd6d225e7 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8a96ed6fb3d60c27829ff699600b64d0b4873a72",
+  "prompts": {},
+  "humans": {
+    "h_7b69bcd6d225e7": {
+      "author": "evan-xl <evanlingo007@gmail.com>"
+    }
+  }
+}
