@@ -5,7 +5,7 @@
 
 This repository contains an agent-based model of rooftop solar adoption in California, as well as the code used to build, calibrate, and validate it.
 This work was completed as part of UC Berkeley's 2026-2027 Undergraduate Data Science Honors Thesis Program. 
-My thesis was advised by Ari Ball-Burack and Professor Duncan Callaway, for whose support I am very grateful and could not have done this without.
+I am very grateful for the support of my thesis advisors, Ari Ball-Burack and Professor Duncan Callaway.
 
 ## Data
 The main source of data for this project is the 2026 version of the Tracking the Sun data set provided by Lawrence Berkeley National Lab, 
