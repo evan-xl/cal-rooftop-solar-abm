@@ -1,0 +1,19 @@
+"notebooks/data exploration/tts_lbnl_exploration.ipynb"
+  s_b4a121733239e2::t_2bba36045535ee 13,19,35,401-1998
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "23dda000cb8269a93e7a96486f19d8c30441ffe1",
+  "prompts": {},
+  "sessions": {
+    "s_b4a121733239e2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "00197c9c-ee4f-48a8-8849-0a8ef5f3e37c",
+        "model": "unknown"
+      },
+      "human_author": "evan-xl <evanlingo007@gmail.com>"
+    }
+  }
+}
