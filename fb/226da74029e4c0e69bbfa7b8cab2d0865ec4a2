@@ -1,0 +1,14 @@
+README.md
+  h_7b69bcd6d225e7 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fb226da74029e4c0e69bbfa7b8cab2d0865ec4a2",
+  "prompts": {},
+  "humans": {
+    "h_7b69bcd6d225e7": {
+      "author": "evan-xl <evanlingo007@gmail.com>"
+    }
+  }
+}
